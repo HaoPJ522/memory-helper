@@ -59,6 +59,10 @@ app/src/main/java/com/haojp/memoryhelper/
     └── EditItemDialog.kt    # 添加/编辑弹窗
 ```
 
+## 📝 设计思路 / 开发笔记
+
+完整设计思路、复习算法约定与构建探索记录见 [DEV_NOTES.md](DEV_NOTES.md)。
+
 ## 📄 License
 
 MIT
