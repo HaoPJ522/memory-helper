@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记忆助手</string>
+    <string name="nav_today">今日</string>
+    <string name="nav_list">知识点</string>
+    <string name="nav_stats">统计</string>
+    <string name="add">添加</string>
+    <string name="review">复习</string>
+    <string name="reveal">显示答案</string>
+    <string name="forget">忘了</string>
+    <string name="fuzzy">模糊</string>
+    <string name="remember">记住</string>
+    <string name="export">导出备份（JSON）</string>
+    <string name="import_backup">导入备份</string>
+    <string name="clear">清空全部数据</string>
+    <string name="search_hint">搜索知识点标题 / 内容 / 分类</string>
+    <string name="recall_hint">先在心里回忆答案，再点击显示</string>
+</resources>
